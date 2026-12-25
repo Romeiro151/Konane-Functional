@@ -211,7 +211,7 @@ class InitialMenu {
   
   @FXML
   def OnHardClicked(): Unit = {
-    chosenDifficulty = "hard"
+    chosenDifficulty = "Hard"
     DifficultySelectionBox.setVisible(false)
   }
 
